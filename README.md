@@ -27,6 +27,18 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
 
+| 분야 | 기술 | 사용 경험 |
+|---|---|---|
+| 백엔드 | FastAPI, SQLAlchemy, MySQL | 라우터·스키마·서비스 계층을 나눠 REST API 서버 구축, 오래 걸리는 LLM 요약은 백그라운드 작업으로 처리 |
+| 인증·보안 | JWT, Google OAuth, Argon2/bcrypt, Fernet | JWT 로그인과 관리자 권한 분리, 비밀번호 해시 저장, 아이 주소·위치 정보 암호화 |
+| 실시간 알림 | SSE, FCM | 경고가 생기면 SSE로 화면에 바로 반영하고, FCM으로 기사·학부모에게 푸시 알림 |
+| 프론트·앱 | JavaScript, Chart.js, Flutter | 관리자 통계 대시보드 구현, Flutter 앱과 FastAPI 서버 연동 |
+| LLM | Gemini API, LangChain, Chroma | 법령·매뉴얼 PDF RAG(출처와 쪽 번호 표시), 경고 판단 Agent, 대화형 챗봇 |
+| 컴퓨터비전 | PyTorch, YOLO26s, W&B | 직접 촬영한 사진으로 전이학습, 5-fold 교차검증으로 모델 비교 |
+| 머신러닝 | LightGBM, Optuna, MLflow | 시계열 교차검증으로 데이터 누수 방지, MLflow로 실험 관리 |
+| 외부 API | 네이버 지도·검색·Geocoding API | 주소 검색, 좌표 변환, 앱에 정류장별 탑승 지도 표시 |
+| 배포·협업 | Railway, ngrok, Git·GitHub | Railway 배포, 기능별 브랜치 운영과 PR 리뷰·병합 |
+
 <br>
 
 ### Projects
@@ -69,3 +81,9 @@
 
 - 네트워크관리사 2급 (2023.06)
 - 매경TEST 우수 등급 (2025.12)
+
+### How I Work
+
+- 같이 작업하는 걸 하나의 결과물을 만들어 가는 과정이라고 생각합니다. 결과물이 점점 구체화되는 걸 볼 때 가장 재미를 느낍니다.
+- 내향적인 편이라 이를 고치려고 최종 프로젝트에서 팀장을 맡았습니다. 브랜치를 나누고 팀원들의 작업을 합치면서 각자 만든 기능을 하나의 서비스로 맞춰 갔습니다.
+- AI 기능을 붙일 때는 잘 될 때보다 틀렸을 때 어떤 일이 생기는지를 먼저 확인합니다.
