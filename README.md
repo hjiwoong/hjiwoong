@@ -1,7 +1,10 @@
-## 전지웅 | Full-stack Developer
+## 전지웅
 
-컴퓨터공학 전공과 1년간의 국비교육으로 화면, 서버, DB, AI 연동까지 직접 만들어 본 신입 개발자입니다.
-객체 검출과 LLM을 활용한 '어린이 통학버스 미하차 방지' 서비스를 팀장으로서 개발했습니다.
+**AI 서비스 개발자 | Python · FastAPI · Flutter | ML·DL·RAG·AI Agent로 예측·안전 웹/앱 개발**
+
+Python 기반으로 머신러닝, 딥러닝, RAG, AI Agent를 활용한 예측·안전 분야 웹·앱 서비스를 개발했습니다.
+지하철 혼잡도 예측 서비스에서는 LightGBM 모델과 관리자 대시보드를, 통학버스 안전 관리 서비스에서는 YOLO 인원 검출과 RAG 기반 대응 안내를 팀장으로서 구현했습니다.
+서버는 FastAPI, 앱은 Flutter로 만들었고, 지하철 서비스는 Railway에 배포해 봤으며 통학버스 서비스는 시연 기간 동안 ngrok으로 공개했습니다.
 
 - Email: jiwoong0353@naver.com
 
@@ -53,6 +56,7 @@
 - 법령·매뉴얼 PDF를 조문 단위로 나눈 RAG, 경고 판단 Agent, 챗봇 개발
 - FastAPI 서버와 SSE 실시간 경고, FCM 푸시 알림 구현
 - 팀원 PR 30여 건 리뷰 및 병합
+- 시연 기간 동안 ngrok으로 서버를 외부에 공개해 앱·관리자 웹과 연결
 
 `YOLO26s` `FastAPI` `MySQL` `Gemini API` `LangChain` `Chroma` `Flutter` `FCM`
 
@@ -66,7 +70,7 @@
 - 관리자 대시보드와 관리자 API 17개 개발 (JWT 권한 분리)
 - Chart.js로 예측값과 실제값 비교, 시간대별 혼잡도 시각화
 - Optuna로 튜닝한 LightGBM을 최종 모델로 채택, 2025년 데이터 평가 **RMSLE 0.166**
-- Railway 배포
+- Railway에 배포해 서비스로 운영해 봄
 
 `FastAPI` `MySQL` `LightGBM` `Optuna` `MLflow` `JavaScript` `Chart.js`
 
