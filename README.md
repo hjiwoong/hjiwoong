@@ -70,7 +70,7 @@ Python 기반으로 머신러닝, 딥러닝, RAG, AI Agent를 활용한 예측�
 - 학부모 앱 홈 화면을 자주 쓰는 기능 위주로 한눈에 보이게 전면 수정
 - 팀원 PR 30여 건을 리뷰하고 병합
 
-[시연 영상](https://youtu.be/SwHj1bBDsP4) / 산출물: [AI 설계서](https://github.com/hjiwoong/school-bus-safety/blob/main/docs/산출물/AI_설계서.pdf) / [AI 성능 평가 보고서](https://github.com/hjiwoong/school-bus-safety/blob/main/docs/산출물/AI_성능_평가_보고서.pdf) / [테스트 결과서](https://github.com/hjiwoong/school-bus-safety/blob/main/docs/산출물/테스트_결과서.pdf) / [API 명세서](https://github.com/hjiwoong/school-bus-safety/blob/main/docs/산출물/API_명세서.pdf)
+산출물: [AI 설계서](https://github.com/hjiwoong/school-bus-safety/blob/main/docs/산출물/AI_설계서.pdf) / [AI 성능 평가 보고서](https://github.com/hjiwoong/school-bus-safety/blob/main/docs/산출물/AI_성능_평가_보고서.pdf) / [테스트 결과서](https://github.com/hjiwoong/school-bus-safety/blob/main/docs/산출물/테스트_결과서.pdf) / [API 명세서](https://github.com/hjiwoong/school-bus-safety/blob/main/docs/산출물/API_명세서.pdf)
 
 `YOLO26s` `FastAPI` `MySQL` `Gemini API` `LangChain` `Chroma` `Flutter` `FCM`
 
