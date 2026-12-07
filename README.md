@@ -19,11 +19,15 @@ Python 기반으로 머신러닝, 딥러닝, RAG, AI Agent를 활용한 예측·
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square)
 ![LightGBM](https://img.shields.io/badge/LightGBM-2E8B57?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![W&B](https://img.shields.io/badge/W%26B-FFBE00?style=flat-square&logo=weightsandbiases&logoColor=black)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
@@ -37,8 +41,9 @@ Python 기반으로 머신러닝, 딥러닝, RAG, AI Agent를 활용한 예측·
 | 실시간 알림 | SSE, FCM | 경고가 생기면 SSE로 화면에 바로 반영하고, FCM으로 기사·학부모에게 푸시 알림 |
 | 스케줄링 | APScheduler | 14일 지난 사진 자동 삭제, 출발 예정 시각이 지나면 미출발 알림 |
 | 프론트·앱 | JavaScript, Chart.js, Flutter | 관리자 통계 대시보드 구현, Flutter 앱과 FastAPI 서버 연동 |
-| LLM | Gemini API, LangChain, Chroma | 법령·매뉴얼 PDF RAG(출처와 쪽 번호 표시), 경고 판단 Agent, 대화형 챗봇 |
-| 컴퓨터비전 | PyTorch, YOLO26s, W&B | 직접 촬영한 사진으로 전이학습, 5-fold 교차검증으로 모델 비교 |
+| LLM | Gemini API, OpenAI API, LangChain(LCEL), Chroma | 법령·매뉴얼 PDF RAG(출처와 쪽 번호 표시), 경고 판단 Agent, 대화형 챗봇, Function Calling 실습 |
+| 컴퓨터비전 | PyTorch, Ultralytics YOLO, OpenCV, Albumentations, W&B | 직접 촬영한 사진으로 YOLO26s 전이학습, 5-fold 교차검증으로 모델 비교, 데이터 증강·YOLO+EasyOCR 결합 실습 |
+| 딥러닝 구현 | PyTorch, torchvision | MLP·CNN·RNN/LSTM·어텐션·트랜스포머(미니 GPT)·ViT 직접 구현, Grad-CAM 시각화, GAN 실습 |
 | 머신러닝 | LightGBM, XGBoost, Optuna, MLflow | 7개 모델 비교, 시계열 교차검증으로 데이터 누수 방지, MLflow로 실험 관리 |
 | 데이터 처리 | Pandas, NumPy, scikit-learn | 공공데이터 7종을 결합한 약 29만 행 전처리와 피처 47개 생성 |
 | 데이터 라벨링 | Roboflow, Google Colab | 직접 촬영한 사진 216장 라벨링, Colab GPU로 학습 |
