@@ -38,18 +38,14 @@ Python 기반으로 머신러닝, 딥러닝, RAG, AI Agent를 활용한 예측�
 
 | 분야 | 기술 | 사용 경험 |
 |---|---|---|
-| 백엔드 | FastAPI, SQLAlchemy, MySQL | 라우터와 서비스 계층을 나눈 REST API 서버 구축, 오래 걸리는 LLM 요약은 백그라운드 작업으로 처리 |
+| 백엔드 | FastAPI, SQLAlchemy, MySQL, APScheduler | 계층을 나눈 REST API 서버 구축, LLM 요약은 백그라운드로 처리하고 오래된 사진은 스케줄러로 자동 삭제 |
 | 인증/보안 | JWT, Google OAuth, Argon2, Fernet | 관리자와 학부모 권한 분리, 비밀번호 해시 저장, 아이 주소 암호화 |
 | 실시간 알림 | SSE, FCM | 경고가 생기면 관리자 화면에 바로 띄우고 기사와 학부모 휴대폰으로 푸시 |
-| 스케줄링 | APScheduler | 14일 지난 사진 자동 삭제, 출발 시각이 지나도 운행이 없으면 미출발 알림 |
-| 프론트/앱 | JavaScript, Chart.js, Flutter | 관리자 통계 대시보드 구현, Flutter 앱과 서버 연동 |
+| 프론트/앱 | JavaScript, Chart.js, Flutter, 네이버 지도 API | 관리자 통계 대시보드와 Flutter 앱 구현, 앱에 정류장별 탑승 지도 표시 |
 | LLM | Gemini API, OpenAI API, LangChain, Chroma | 법령과 매뉴얼 PDF로 RAG 구현(근거 쪽 번호 표시), 경고 판단 Agent와 챗봇 개발 |
-| 컴퓨터비전 | PyTorch, Ultralytics YOLO, OpenCV, Albumentations, W&B | 직접 찍은 사진으로 YOLO26s 전이학습, 5-fold 교차검증으로 모델 비교 |
+| 컴퓨터비전 | PyTorch, Ultralytics YOLO, OpenCV, Roboflow, W&B | 직접 찍은 사진 216장을 라벨링해 YOLO26s 전이학습, 5-fold 교차검증으로 모델 비교 |
 | 딥러닝 | PyTorch, torchvision | 수업에서 CNN, LSTM, 트랜스포머, ViT를 직접 구현하고 Grad-CAM으로 결과 확인 |
-| 머신러닝 | LightGBM, XGBoost, Optuna, MLflow | 7개 모델을 비교해 LightGBM 채택, 시계열 교차검증으로 데이터 누수 방지 |
-| 데이터 처리 | Pandas, NumPy, scikit-learn | 공공데이터 7종을 합친 약 29만 행 전처리와 피처 47개 생성 |
-| 데이터 라벨링 | Roboflow, Google Colab | 직접 찍은 사진 216장 라벨링 후 Colab GPU로 학습 |
-| 외부 API | 네이버 지도 API | 주소 검색과 좌표 변환, 앱에 정류장별 탑승 지도 표시 |
+| 머신러닝 | Pandas, scikit-learn, LightGBM, XGBoost, Optuna, MLflow | 공공데이터 7종 약 29만 행으로 피처 47개를 만들고 7개 모델을 비교해 LightGBM 채택 |
 | 테스트 | unittest, FastAPI TestClient | 서버 기능 44개 항목과 자동 테스트 41개 작성, 실제 휴대폰으로 통합 테스트 |
 | 배포/협업 | Railway, Gunicorn, ngrok, Git | Railway 배포, 기능별 브랜치 운영과 팀원 PR 리뷰 |
 
@@ -97,7 +93,7 @@ Python 기반으로 머신러닝, 딥러닝, RAG, AI Agent를 활용한 예측�
 수업 실습에서 먼저 만들어 보고, 그때 익힌 구조를 팀 프로젝트에 가져가 발전시켰습니다.
 
 - **[한강공원 주차장 혼잡도 예측](https://github.com/hjiwoong/hangang_parking)** (수업 실습)
-  FastAPI 서버에 머신러닝 예측을 붙이고 Railway로 배포했습니다. 이 구조를 지하철 혼잡도 예측 프로젝트에 적용했습니다.
+  FastAPI 서버에 머신러닝 예측을 붙이고 Railway로 배포했습니다. 여기서 해 본 배포 과정이 지하철 프로젝트 때 도움이 됐습니다.
 - **[도로 위험 감지 신고 앱](https://github.com/hjiwoong/road-hazard-detection)** (수업 실습)
   수업에서 배운 YOLO 감지와 RAG 규정 안내, Agent 자동 신고서, Flutter 앱을 직접 구현했습니다. 이 경험을 바탕으로 통학버스 프로젝트를 설계했습니다.
 
