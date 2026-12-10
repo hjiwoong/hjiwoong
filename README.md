@@ -98,8 +98,8 @@ Python 기반으로 머신러닝, 딥러닝, RAG, AI Agent를 활용한 예측�
 
 - **[한강공원 주차장 혼잡도 예측](https://github.com/hjiwoong/hangang_parking)** (수업 실습)
   FastAPI 서버에 머신러닝 예측을 붙이고 Railway로 배포했습니다. 이 구조를 지하철 혼잡도 예측 프로젝트에 적용했습니다.
-- **[도로 위험 감지 신고 앱](https://github.com/hjiwoong/road-hazard-detection)** (개인 실습)
-  YOLO 감지와 RAG 규정 안내, Agent 자동 신고서, Flutter 앱을 혼자 구현했습니다. 이 경험을 바탕으로 통학버스 프로젝트를 설계했습니다.
+- **[도로 위험 감지 신고 앱](https://github.com/hjiwoong/road-hazard-detection)** (수업 실습)
+  수업에서 배운 YOLO 감지와 RAG 규정 안내, Agent 자동 신고서, Flutter 앱을 직접 구현했습니다. 이 경험을 바탕으로 통학버스 프로젝트를 설계했습니다.
 
 <br>
 
