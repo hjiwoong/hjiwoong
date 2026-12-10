@@ -84,7 +84,7 @@ Python 기반으로 머신러닝, 딥러닝, RAG, AI Agent를 활용한 예측�
 - 관리자 대시보드와 관리자 API 17개를 만들고 JWT로 관리자 권한 분리
 - Chart.js로 예측값과 실제값을 비교하고 시간대별 혼잡도를 시각화
 - Optuna로 튜닝한 LightGBM을 최종 모델로 채택해 2025년 데이터 기준 **RMSLE 0.166**
-- Railway에 배포해 실제 서비스로 운영
+- Railway에 배포해 실제 서비스로 운영 (현재 서버 종료)
 
 [시연 영상](https://youtu.be/avMtpPppTdU)
 
