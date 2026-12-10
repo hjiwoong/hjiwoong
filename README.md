@@ -69,7 +69,6 @@ Python 기반으로 머신러닝, 딥러닝, RAG, AI Agent를 활용한 예측�
 - 서버 기능 44개 항목과 자동 테스트 41개로 검증하고 실제 휴대폰으로 통합 테스트 진행
 - 아동 사진은 14일 뒤 자동 삭제하고 볼 수 있는 사람을 제한하도록 개인정보 처리 설계
 - 학부모 앱 홈 화면을 자주 쓰는 기능 위주로 한눈에 보이게 전면 수정
-- 팀원 PR 30여 건을 리뷰하고 병합
 
 [시연 영상](https://youtu.be/wSh14mea02E) / 산출물: [AI 설계서](https://github.com/hjiwoong/school-bus-safety/blob/main/docs/산출물/AI_설계서.pdf) / [AI 성능 평가 보고서](https://github.com/hjiwoong/school-bus-safety/blob/main/docs/산출물/AI_성능_평가_보고서.pdf) / [테스트 결과서](https://github.com/hjiwoong/school-bus-safety/blob/main/docs/산출물/테스트_결과서.pdf) / [API 명세서](https://github.com/hjiwoong/school-bus-safety/blob/main/docs/산출물/API_명세서.pdf)
 
